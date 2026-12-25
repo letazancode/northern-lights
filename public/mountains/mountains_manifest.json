@@ -1,0 +1,469 @@
+{
+ "version": 1,
+ "generator": "tools/build_mountains.py",
+ "source": {
+  "dataset": "ArcticDEM v4.1 mosaics, 2 m",
+  "provider": "Polar Geospatial Center, University of Minnesota",
+  "license": "CC-BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "DEM(s) created by the Polar Geospatial Center from DigitalGlobe, Inc. imagery. Porter, Claire, et al., 2023, \"ArcticDEM, Version 4.1\", https://doi.org/10.7910/DVN/3VDC4W, Harvard Dataverse, V1. Licensed under CC-BY 4.0. Changed for this scene: cropped, turned, scaled, micro relief added.",
+  "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/mosaics/v4.1/2m"
+ },
+ "moonDirection": [
+  -0.758112,
+  0.34202,
+  0.555237
+ ],
+ "wind": [
+  0.8,
+  0.6
+ ],
+ "bytes": 20561622,
+ "massifs": [
+  {
+   "name": "massif_vestrahorn_n",
+   "landform": "Vestrahorn, Stokksnes",
+   "reference": "Ref 6",
+   "source": {
+    "tiles": [
+     "16_55_1_1_2m_v4.1"
+    ],
+    "centre": {
+     "lat": 64.28071,
+     "lon": -15.02239
+    },
+    "metres": [
+     6200,
+     2900
+    ],
+    "gridBearing": 5,
+    "foot": 64.5,
+    "scale": 0.11935,
+    "heightScale": 0.17903
+   },
+   "position": [
+    -95,
+    0,
+    -472
+   ],
+   "rotationY": 0.099669,
+   "size": [
+    740,
+    346.129
+   ],
+   "top": 180.3,
+   "skirt": 19.0,
+   "uMassifStyle": [
+    66,
+    0.2,
+    0.75,
+    1.0
+   ],
+   "lods": [
+    {
+     "file": "massif_vestrahorn_n_lod0.glb",
+     "bytes": 1187052,
+     "sha256": "b8a458dbdaaf0279dee6065b2157da7745168f367ee20d989607c9bb4d228e51",
+     "triangles": 73999,
+     "vertices": 37089
+    },
+    {
+     "file": "massif_vestrahorn_n_lod1.glb",
+     "bytes": 289944,
+     "sha256": "43d90170764e72fa590b5b33fb4c163c0adde496324861ffd41d4f429049024f",
+     "triangles": 17999,
+     "vertices": 9034
+    }
+   ],
+   "gnorm": {
+    "file": "massif_vestrahorn_n_gnorm.webp",
+    "bytes": 1217978,
+    "sha256": "311251459b0a881ba133eb8ca13f4b1c245108a7cb7165c9ccc05d6698f820a9",
+    "size": [
+     4096,
+     2048
+    ]
+   },
+   "geo": {
+    "file": "massif_vestrahorn_n_geo.webp",
+    "bytes": 846268,
+    "sha256": "26dc50fcc6bf8f05f949b28e50bc316d9dd64ac1edc5d1ac4a4a96fd13a796ba",
+    "size": [
+     2048,
+     1024
+    ]
+   }
+  },
+  {
+   "name": "massif_oraefajokull_ne",
+   "landform": "Oraefajokull, Hrutsfjall crags from the south-west",
+   "reference": "Ref 8",
+   "source": {
+    "tiles": [
+     "15_54_2_1_2m_v4.1",
+     "15_54_2_2_2m_v4.1"
+    ],
+    "centre": {
+     "lat": 64.03417,
+     "lon": -16.81896
+    },
+    "metres": [
+     7200,
+     7400
+    ],
+    "gridBearing": 32,
+    "foot": 215.5,
+    "scale": 0.07778,
+    "heightScale": 0.12444
+   },
+   "position": [
+    309,
+    0,
+    -547
+   ],
+   "rotationY": -0.526627,
+   "size": [
+    560,
+    575.556
+   ],
+   "top": 208.76,
+   "skirt": 19.0,
+   "uMassifStyle": [
+    62,
+    0.35,
+    0.65,
+    0.55
+   ],
+   "lods": [
+    {
+     "file": "massif_oraefajokull_ne_lod0.glb",
+     "bytes": 1026340,
+     "sha256": "384a57bc19f9839c8bbfe9db60cff028c99172d4250499efe3583a91ab06dc58",
+     "triangles": 63999,
+     "vertices": 32053
+    },
+    {
+     "file": "massif_oraefajokull_ne_lod1.glb",
+     "bytes": 257768,
+     "sha256": "d99fe504cdf5375af24e523a8c753ecfd3737766b14856eaa9c74dffe3201f32",
+     "triangles": 15999,
+     "vertices": 8025
+    }
+   ],
+   "gnorm": {
+    "file": "massif_oraefajokull_ne_gnorm.webp",
+    "bytes": 2017626,
+    "sha256": "07fe464dfd595954f9055db0d7e1ea2803e0abb4e87c98bb809e653c8bc23c5a",
+    "size": [
+     3072,
+     3072
+    ]
+   },
+   "geo": {
+    "file": "massif_oraefajokull_ne_geo.webp",
+    "bytes": 2020902,
+    "sha256": "90844b8b1f025ebb49c691a891910c399f4ca48ea667da11bfd2bc67cc12bf5b",
+    "size": [
+     2048,
+     2048
+    ]
+   }
+  },
+  {
+   "name": "massif_kirkjufell_w",
+   "landform": "Kirkjufell",
+   "reference": "Ref 5",
+   "source": {
+    "tiles": [
+     "15_51_1_1_2m_v4.1"
+    ],
+    "centre": {
+     "lat": 64.9417,
+     "lon": -23.3069
+    },
+    "metres": [
+     2300,
+     2000
+    ],
+    "gridBearing": -22,
+    "foot": 75.6,
+    "scale": 0.18696,
+    "heightScale": 0.20939
+   },
+   "position": [
+    -470,
+    0,
+    66
+   ],
+   "rotationY": 1.690225,
+   "size": [
+    430,
+    373.913
+   ],
+   "top": 122.07,
+   "skirt": 19.0,
+   "uMassifStyle": [
+    32,
+    1.0,
+    0.45,
+    0.35
+   ],
+   "lods": [
+    {
+     "file": "massif_kirkjufell_w_lod0.glb",
+     "bytes": 802424,
+     "sha256": "71a9a5d1b6478d68cfb2c50ccc6d4f24eee8e28382116d53ef3ae264e60f755e",
+     "triangles": 50000,
+     "vertices": 25058
+    },
+    {
+     "file": "massif_kirkjufell_w_lod1.glb",
+     "bytes": 193788,
+     "sha256": "2c6ab171105bca33c2a3d18807b46877f4aa9330f16489a057e35979dc3a585d",
+     "triangles": 11999,
+     "vertices": 6027
+    }
+   ],
+   "gnorm": {
+    "file": "massif_kirkjufell_w_gnorm.webp",
+    "bytes": 408752,
+    "sha256": "10de2d564ccb069371f07eb904ea504b616053948a92168953cba2cf7b4dcd59",
+    "size": [
+     2048,
+     2048
+    ]
+   },
+   "geo": {
+    "file": "massif_kirkjufell_w_geo.webp",
+    "bytes": 825730,
+    "sha256": "e0d5cc2b674d10f693892af4a1b1586ec05848a2ac476ed785a71e99538e7ce9",
+    "size": [
+     2048,
+     2048
+    ]
+   }
+  },
+  {
+   "name": "massif_blafjall_nw",
+   "landform": "Blafjall",
+   "reference": "Ref 7",
+   "source": {
+    "tiles": [
+     "17_53_1_2_2m_v4.1"
+    ],
+    "centre": {
+     "lat": 65.44165,
+     "lon": -16.85645
+    },
+    "metres": [
+     6000,
+     3700
+    ],
+    "gridBearing": 40,
+    "foot": 660.1,
+    "scale": 0.09,
+    "heightScale": 0.144
+   },
+   "position": [
+    -452,
+    0,
+    -218
+   ],
+   "rotationY": 1.207649,
+   "size": [
+    540,
+    333.0
+   ],
+   "top": 115.57,
+   "skirt": 19.0,
+   "uMassifStyle": [
+    44,
+    0.85,
+    0.95,
+    0.45
+   ],
+   "lods": [
+    {
+     "file": "massif_blafjall_nw_lod0.glb",
+     "bytes": 834224,
+     "sha256": "cedcdbbcf8dd75cb92a0970aa0df93ed7eafd769f3a75c2a0cd143e0e2b802d2",
+     "triangles": 52000,
+     "vertices": 26048
+    },
+    {
+     "file": "massif_blafjall_nw_lod1.glb",
+     "bytes": 209652,
+     "sha256": "f9e1d215d89ade642f833bd51c2c2f95d3352bf465271686aead9486c8820062",
+     "triangles": 12999,
+     "vertices": 6520
+    }
+   ],
+   "gnorm": {
+    "file": "massif_blafjall_nw_gnorm.webp",
+    "bytes": 927372,
+    "sha256": "af62a946a10a5e5dc18eae9e9d97a98b1d33ba01873a4da1856106cb0a4a2618",
+    "size": [
+     2048,
+     2048
+    ]
+   },
+   "geo": {
+    "file": "massif_blafjall_nw_geo.webp",
+    "bytes": 1615340,
+    "sha256": "f5b3912dce142c556ccd2e08a24e3f5adcfa717838c01fa1746281ce72df399c",
+    "size": [
+     2048,
+     2048
+    ]
+   }
+  },
+  {
+   "name": "massif_hverfjall_e",
+   "landform": "Hverfjall",
+   "reference": "Ref 7",
+   "source": {
+    "tiles": [
+     "17_53_1_2_2m_v4.1"
+    ],
+    "centre": {
+     "lat": 65.604,
+     "lon": -16.8725
+    },
+    "metres": [
+     2300,
+     2100
+    ],
+    "gridBearing": 30,
+    "foot": 352.2,
+    "scale": 0.24348,
+    "heightScale": 0.36522
+   },
+   "position": [
+    560,
+    0,
+    -48
+   ],
+   "rotationY": -1.510868,
+   "size": [
+    560,
+    511.304
+   ],
+   "top": 88.1,
+   "skirt": 19.0,
+   "uMassifStyle": [
+    52,
+    0.1,
+    1.15,
+    0.85
+   ],
+   "lods": [
+    {
+     "file": "massif_hverfjall_e_lod0.glb",
+     "bytes": 738448,
+     "sha256": "847f1dc66da82e42b10cc9922266023592981563bdec20fc29e633c04693b5d1",
+     "triangles": 45999,
+     "vertices": 23060
+    },
+    {
+     "file": "massif_hverfjall_e_lod1.glb",
+     "bytes": 193804,
+     "sha256": "acf4020e8173fb569ede2ab4c163641b80c3f690e1c54816a423fcf44fab0beb",
+     "triangles": 12000,
+     "vertices": 6028
+    }
+   ],
+   "gnorm": {
+    "file": "massif_hverfjall_e_gnorm.webp",
+    "bytes": 590096,
+    "sha256": "203e56de6a4d369b65dd66310f3eaddf34a21dbd163aa2480789a9f6641d9027",
+    "size": [
+     2048,
+     2048
+    ]
+   },
+   "geo": {
+    "file": "massif_hverfjall_e_geo.webp",
+    "bytes": 1157448,
+    "sha256": "06774baa64c1201eda95592ebb47c5e35a2d47d07c36a87e3dd3d843c1fa0025",
+    "size": [
+     2048,
+     2048
+    ]
+   }
+  },
+  {
+   "name": "massif_ring_se",
+   "landform": "Blafjall, the long north-east side",
+   "reference": "Ref 7",
+   "source": {
+    "tiles": [
+     "17_53_1_2_2m_v4.1"
+    ],
+    "centre": {
+     "lat": 65.43265,
+     "lon": -16.85695
+    },
+    "metres": [
+     10500,
+     4800
+    ],
+    "gridBearing": -120,
+    "foot": 729.1,
+    "scale": 0.07619,
+    "heightScale": 0.1219
+   },
+   "position": [
+    150,
+    0,
+    535
+   ],
+   "rotationY": -2.925042,
+   "size": [
+    800,
+    365.714
+   ],
+   "top": 98.25,
+   "skirt": 19.0,
+   "uMassifStyle": [
+    58,
+    0.6,
+    0.9,
+    0.7
+   ],
+   "lods": [
+    {
+     "file": "massif_ring_se_lod0.glb",
+     "bytes": 738388,
+     "sha256": "454850e4526da775943dd5ca2c065234cbe894b4c9d17e7bbfbc1f1d3c038a80",
+     "triangles": 45999,
+     "vertices": 23057
+    },
+    {
+     "file": "massif_ring_se_lod1.glb",
+     "bytes": 193820,
+     "sha256": "4bbcdf273257e1fa2a47fd94bce859a58bc309757ee200dc8fc5f1ea8b1ce8b1",
+     "triangles": 12000,
+     "vertices": 6029
+    }
+   ],
+   "gnorm": {
+    "file": "massif_ring_se_gnorm.webp",
+    "bytes": 1338702,
+    "sha256": "cb0f0d4458e046239263d12026b8e8c908366cd0003492fc137244905e64987f",
+    "size": [
+     4096,
+     2048
+    ]
+   },
+   "geo": {
+    "file": "massif_ring_se_geo.webp",
+    "bytes": 929756,
+    "sha256": "817e3b20cfc72bcef354e396040b1d5435fb0a3cde0ebe1cd6884aa23e0fa169",
+    "size": [
+     2048,
+     1024
+    ]
+   }
+  }
+ ]
+}

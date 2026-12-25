@@ -1,0 +1,547 @@
+:root {
+  --night: #03060a;
+  --snow: #e6edf0;
+  --mist: #a3b4bb;
+  --safe-t: max(env(safe-area-inset-top), 1rem);
+  --safe-r: max(env(safe-area-inset-right), 1rem);
+  --safe-b: max(env(safe-area-inset-bottom), 1rem);
+  --safe-l: max(env(safe-area-inset-left), 1rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--night);
+  color: var(--snow);
+  font-family: 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+#view {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  touch-action: none;
+}
+
+body[data-state='exploring'] #view {
+  cursor: grab;
+}
+
+body[data-state='exploring'] #view:active {
+  cursor: grabbing;
+}
+
+/* Entry and pause. Text sits low so the sky stays open. */
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l);
+  overflow: hidden auto;
+  scrollbar-width: none;
+  background: linear-gradient(to top, rgb(3 6 10 / 0.86), rgb(3 6 10 / 0.4) 55%, rgb(3 6 10 / 0.12));
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    opacity 700ms ease,
+    visibility 0s;
+}
+
+#overlay::-webkit-scrollbar {
+  display: none;
+}
+
+body[data-state='exploring'] #overlay {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 900ms ease,
+    visibility 0s 900ms;
+}
+
+.card {
+  margin-top: auto;
+  padding: clamp(0.25rem, 3vmin, 3rem);
+  max-width: 100%;
+}
+
+.eyebrow {
+  font-size: clamp(0.7rem, 0.62rem + 0.3vw, 0.875rem);
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+
+h1 {
+  margin: 0.12em 0 0.14em -0.05em;
+  font-size: clamp(2.9rem, min(15vw, 19vh), 7.5rem);
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+#subtitle {
+  font-size: clamp(1rem, 0.92rem + 0.35vw, 1.25rem);
+  line-height: 1.4;
+  text-wrap: balance;
+  color: var(--snow);
+}
+
+#enter {
+  margin-top: clamp(1rem, 4vh, 2.25rem);
+  min-width: 9rem;
+  min-height: 3rem;
+  padding: 0 2rem;
+  border: 1px solid rgb(230 237 240 / 0.55);
+  border-radius: 999px;
+  background: rgb(3 6 10 / 0.35);
+  color: inherit;
+  font: inherit;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition:
+    background 200ms ease,
+    color 200ms ease;
+}
+
+#enter:hover:enabled {
+  background: var(--snow);
+  color: var(--night);
+}
+
+#enter:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+:is(#enter, #pause, #run, .choice button):focus-visible {
+  outline: 2px solid var(--snow);
+  outline-offset: 4px;
+}
+
+/* Entry and pause only: they live inside the overlay. Side by side, or one below the other on a narrow phone. */
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(0.5rem, 1.6vh, 0.75rem) 0.75rem;
+  margin-top: clamp(0.75rem, 2.5vh, 1.25rem);
+}
+
+.choice {
+  position: relative;
+  display: flex;
+  max-width: 100%;
+  border: 1px solid rgb(230 237 240 / 0.2);
+  border-radius: 1.4rem;
+  cursor: default;
+}
+
+/* A near miss must not start the walk. */
+.choice::before {
+  content: '';
+  position: absolute;
+  inset: -0.5rem;
+}
+
+.choice button {
+  position: relative;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0 clamp(0.7rem, 3.5vw, 1.1rem);
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  color: var(--mist);
+  font: inherit;
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background 200ms ease,
+    color 200ms ease;
+}
+
+.choice button:hover {
+  color: var(--snow);
+}
+
+.choice button[aria-pressed='true'] {
+  background: rgb(230 237 240 / 0.14);
+  color: var(--snow);
+}
+
+.hint {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.4rem;
+  margin-top: clamp(0.9rem, 3vh, 1.75rem);
+  font-size: 0.875rem;
+  color: var(--mist);
+}
+
+.hint kbd {
+  font: inherit;
+  color: var(--snow);
+}
+
+body[data-input='mouse'] .hint-touch,
+body[data-input='touch'] .hint-keys {
+  display: none;
+}
+
+#problem {
+  margin-top: 1rem;
+  max-width: 34ch;
+  line-height: 1.4;
+  color: #ffc9a3;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Touch only: a quiet way out. Mouse users have Escape. */
+#pause {
+  display: none;
+  position: absolute;
+  top: max(env(safe-area-inset-top), 0.5rem);
+  right: max(env(safe-area-inset-right), 0.5rem);
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--snow);
+  opacity: 0.32;
+  touch-action: manipulation;
+}
+
+#pause svg {
+  display: block;
+  width: 1.25rem;
+  margin: auto;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
+body[data-state='exploring'][data-input='touch'] #pause {
+  display: block;
+}
+
+#pause:is(:active, :focus-visible) {
+  opacity: 1;
+}
+
+/* Touch only, beside the way out. A keyboard has Shift. */
+#run {
+  display: none;
+  position: absolute;
+  top: max(env(safe-area-inset-top), 0.5rem);
+  right: calc(max(env(safe-area-inset-right), 0.5rem) + 3.25rem);
+  height: 2.75rem;
+  padding: 0 1.1rem;
+  border: 1px solid rgb(230 237 240 / 0.5);
+  border-radius: 999px;
+  background: none;
+  color: var(--snow);
+  font: inherit;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  opacity: 0.4;
+  touch-action: manipulation;
+  transition: opacity 200ms ease;
+}
+
+#run[aria-pressed='true'] {
+  background: rgb(230 237 240 / 0.18);
+  opacity: 0.9;
+}
+
+body[data-state='exploring'][data-input='touch'] #run {
+  display: block;
+}
+
+#run:is(:active, :focus-visible) {
+  opacity: 1;
+}
+
+/* Says once what Shift did, and leaves. */
+#run-indicator {
+  display: none;
+  position: absolute;
+  bottom: calc(var(--safe-b) + 1rem);
+  left: 50%;
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-shadow: 0 0 0.75rem var(--night);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  transition: opacity 260ms ease;
+}
+
+body[data-state='exploring'][data-input='mouse'] #run-indicator {
+  display: block;
+}
+
+#run-indicator.shown {
+  opacity: 0.8;
+}
+
+/* Appears under the walking thumb and leaves with it. */
+#pad {
+  position: absolute;
+  /* The touch point, held far enough in to keep the ring out of notches and corners. */
+  top: clamp(56px + var(--safe-t), var(--y, 0px), 100% - 56px - var(--safe-b));
+  left: clamp(56px + var(--safe-l), var(--x, 0px), 100% - 56px - var(--safe-r));
+  width: 112px;
+  height: 112px;
+  margin: -56px 0 0 -56px;
+  border: 1px solid rgb(230 237 240 / 0.22);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 260ms ease;
+}
+
+#pad.held {
+  opacity: 1;
+}
+
+#pad span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border-radius: 50%;
+  background: rgb(230 237 240 / 0.2);
+}
+
+/*
+ * The loader. Only `transform` and `opacity` ever move, so the browser plays it all without the page, also while the scene
+ * is built. The light is painted once, in soft gradients: a live blur would cost every frame.
+ */
+#loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l);
+  overflow: hidden;
+  background: linear-gradient(to bottom, #02040a, #050d18 55%, #0a1a24);
+  text-align: center;
+  cursor: progress;
+  transition: opacity 700ms ease 150ms;
+}
+
+#loader.done {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loader-sky,
+.loader-sky i {
+  position: absolute;
+  inset: 0;
+}
+
+.loader-stars {
+  background-image:
+    radial-gradient(circle at 18% 22%, rgb(230 237 240 / 0.7) 0 0.6px, transparent 1.2px),
+    radial-gradient(circle at 71% 12%, rgb(230 237 240 / 0.5) 0 0.6px, transparent 1.2px),
+    radial-gradient(circle at 46% 61%, rgb(230 237 240 / 0.4) 0 0.5px, transparent 1.1px),
+    radial-gradient(circle at 88% 74%, rgb(230 237 240 / 0.6) 0 0.6px, transparent 1.2px);
+  background-size: 173px 149px, 229px 211px, 131px 181px, 307px 263px;
+  opacity: 0.55;
+}
+
+/*
+ * Wider than the screen, so that no drift ever shows an edge. A wide screen repeats the rays and does not stretch them.
+ * Every ray ends inside its tile, and no two tiles are equally wide, so the repeat has no seam and no beat.
+ */
+.loader-sky .loader-curtain {
+  inset: -8% -30% 18%;
+  background-repeat: repeat-x;
+  background-position: 50% 0;
+  opacity: 0.7;
+  will-change: transform, opacity;
+}
+
+.loader-curtain.emerald {
+  background-image:
+    radial-gradient(5% 34% at 24% 52%, rgb(86 226 158 / 0.34), transparent),
+    radial-gradient(4% 42% at 33% 46%, rgb(98 236 170 / 0.4), transparent),
+    radial-gradient(6% 38% at 42% 50%, rgb(86 226 158 / 0.36), transparent),
+    radial-gradient(4% 30% at 51% 57%, rgb(110 240 180 / 0.32), transparent),
+    radial-gradient(5% 40% at 60% 51%, rgb(86 226 158 / 0.36), transparent),
+    radial-gradient(7% 32% at 72% 44%, rgb(86 226 158 / 0.26), transparent),
+    radial-gradient(46% 22% at 48% 62%, rgb(58 190 134 / 0.3), transparent);
+  background-size: min(100%, 41rem) 100%;
+  animation: loader-drift 19s ease-in-out infinite alternate;
+}
+
+.loader-curtain.teal {
+  background-image:
+    radial-gradient(7% 40% at 18% 42%, rgb(70 190 200 / 0.26), transparent),
+    radial-gradient(5% 46% at 38% 36%, rgb(70 190 200 / 0.28), transparent),
+    radial-gradient(8% 38% at 57% 40%, rgb(64 176 196 / 0.26), transparent),
+    radial-gradient(5% 44% at 79% 38%, rgb(70 190 200 / 0.28), transparent),
+    radial-gradient(44% 26% at 55% 48%, rgb(40 132 150 / 0.24), transparent);
+  background-size: min(100%, 53rem) 100%;
+  animation: loader-drift 27s ease-in-out -9s infinite alternate-reverse;
+}
+
+.loader-curtain.violet {
+  background-image:
+    radial-gradient(9% 40% at 30% 27%, rgb(140 112 224 / 0.24), transparent),
+    radial-gradient(7% 46% at 50% 22%, rgb(150 120 232 / 0.26), transparent),
+    radial-gradient(10% 38% at 68% 28%, rgb(132 104 216 / 0.24), transparent),
+    radial-gradient(47% 28% at 49% 26%, rgb(98 78 178 / 0.2), transparent);
+  background-size: min(100%, 67rem) 100%;
+  animation: loader-drift 35s ease-in-out -21s infinite alternate;
+}
+
+@keyframes loader-drift {
+  from {
+    opacity: 0.45;
+    transform: translate3d(-7%, 1%, 0) scaleX(0.94);
+  }
+  50% {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0.6;
+    transform: translate3d(7%, -2%, 0) scaleX(1.12);
+  }
+}
+
+.loader-sky .loader-horizon {
+  top: auto;
+  height: 34%;
+  background: linear-gradient(to top, var(--night) 12%, transparent);
+}
+
+.loader-emblem {
+  position: relative;
+  width: clamp(4.5rem, 21vmin, 7.5rem);
+  aspect-ratio: 1;
+}
+
+.loader-emblem svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+}
+
+/* Two pictures and not one: a browser moves a whole picture for free, but paints again to move a part of one. */
+.loader-ring {
+  will-change: transform;
+  animation: loader-turn 48s linear infinite;
+}
+
+.loader-star {
+  opacity: 0.85;
+  will-change: opacity;
+  animation: loader-breathe 5.5s ease-in-out infinite alternate;
+}
+
+@keyframes loader-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loader-breathe {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.loader-place {
+  position: relative;
+  margin: clamp(1rem, 4vh, 2rem) 0 clamp(0.9rem, 3.2vh, 1.6rem);
+  font-size: clamp(1rem, 0.85rem + 0.8vw, 1.5rem);
+  font-weight: 300;
+  letter-spacing: 0.16em;
+  text-indent: 0.16em; /* balances the space after the last letter */
+  text-transform: uppercase;
+}
+
+.loader-track {
+  position: relative;
+  width: min(16rem, 64vw);
+  height: 2px;
+  overflow: hidden;
+  background: rgb(230 237 240 / 0.14);
+}
+
+.loader-bar {
+  display: block;
+  height: 100%;
+  background: #7df0bd;
+  transform: scaleX(0);
+  transform-origin: left;
+  will-change: transform;
+  transition: transform 800ms cubic-bezier(0.22, 0.7, 0.3, 1);
+}
+
+.loader-stage {
+  position: relative;
+  min-height: 1.4em;
+  margin-top: 0.9rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--mist);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0s !important;
+  }
+}

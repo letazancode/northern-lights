@@ -1,0 +1,1438 @@
+{
+ "version": 1,
+ "generator": "tools/build_pbr_textures.py",
+ "license": "CC0-1.0",
+ "normalConvention": "OpenGL (Y up)",
+ "terrainLayers": [
+  "black_sand",
+  "basalt_shingle",
+  "basalt_cliff",
+  "basalt_scree",
+  "arctic_snow",
+  "tundra_moss"
+ ],
+ "totalBytes": 54479424,
+ "sets": {
+  "black_sand": {
+   "kind": "terrain",
+   "layer": 0,
+   "prop": null,
+   "tileMetres": 2.4,
+   "roughnessBand": [
+    0.58,
+    0.84
+   ],
+   "sources": [
+    "aerial_beach_01",
+    "gravel_stones",
+    "sand_02"
+   ],
+   "sourceFiles": [
+    "aerial_beach_01/Displacement.jpg",
+    "gravel_stones/AO.jpg",
+    "gravel_stones/Diffuse.jpg",
+    "gravel_stones/Displacement.jpg",
+    "gravel_stones/Rough.jpg",
+    "gravel_stones/nor_gl.jpg",
+    "sand_02/AO.jpg",
+    "sand_02/Diffuse.jpg",
+    "sand_02/Displacement.jpg",
+    "sand_02/Rough.jpg",
+    "sand_02/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "black_sand_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1850902,
+     "sha256": "1efd18c906756d1a8c4fe33fc9df423e91906f7a6741e1adfc80b6aa3b54cde3",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 1,
+        "max": 39,
+        "p1": 9.0,
+        "p50": 19.0,
+        "p99": 31.0,
+        "mean": 19.264,
+        "std": 4.68
+       },
+       "albedo.g": {
+        "min": 1,
+        "max": 39,
+        "p1": 8.0,
+        "p50": 19.0,
+        "p99": 29.0,
+        "mean": 18.484,
+        "std": 4.619
+       },
+       "albedo.b": {
+        "min": 0,
+        "max": 37,
+        "p1": 8.0,
+        "p50": 18.0,
+        "p99": 29.0,
+        "mean": 18.135,
+        "std": 4.668
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 11.0,
+        "p50": 114.0,
+        "p99": 244.0,
+        "mean": 119.548,
+        "std": 57.245
+       }
+      },
+      "seam": 0.95
+     }
+    },
+    "nrao": {
+     "file": "black_sand_nrao.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5039802,
+     "sha256": "3dfeed8ad88818b30d5a59c784e3b79edb54f9e38cb5968da0516c82452a15da",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 23.4,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 16,
+        "max": 248,
+        "p1": 56.0,
+        "p50": 128.0,
+        "p99": 200.0,
+        "mean": 128.154,
+        "std": 30.665
+       },
+       "normal.y": {
+        "min": 16,
+        "max": 240,
+        "p1": 48.0,
+        "p50": 128.0,
+        "p99": 208.0,
+        "mean": 128.313,
+        "std": 37.476
+       },
+       "roughness": {
+        "min": 148,
+        "max": 201,
+        "p1": 161.0,
+        "p50": 188.0,
+        "p99": 201.0,
+        "mean": 185.822,
+        "std": 7.465
+       },
+       "ao": {
+        "min": 109,
+        "max": 255,
+        "p1": 109.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 214.119,
+        "std": 41.005
+       }
+      },
+      "seam": 0.939,
+      "normalXYVariance": 0.1415,
+      "normalMaxLengthXY": 0.9474
+     }
+    }
+   }
+  },
+  "basalt_shingle": {
+   "kind": "terrain",
+   "layer": 1,
+   "prop": "shingle",
+   "tileMetres": 3.0,
+   "roughnessBand": [
+    0.45,
+    0.92
+   ],
+   "sources": [
+    "ganges_river_pebbles"
+   ],
+   "sourceFiles": [
+    "ganges_river_pebbles/AO.jpg",
+    "ganges_river_pebbles/Diffuse.jpg",
+    "ganges_river_pebbles/Displacement.jpg",
+    "ganges_river_pebbles/Rough.jpg",
+    "ganges_river_pebbles/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "basalt_shingle_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1203618,
+     "sha256": "b50a149e10cc4f39eb7c1e85c0df4309e40b783e16c8970b330d9cbc985c70c8",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 1,
+        "max": 57,
+        "p1": 14.0,
+        "p50": 31.0,
+        "p99": 46.0,
+        "mean": 30.997,
+        "std": 7.685
+       },
+       "albedo.g": {
+        "min": 3,
+        "max": 58,
+        "p1": 14.0,
+        "p50": 31.0,
+        "p99": 48.0,
+        "mean": 31.634,
+        "std": 8.244
+       },
+       "albedo.b": {
+        "min": 4,
+        "max": 62,
+        "p1": 16.0,
+        "p50": 33.0,
+        "p99": 52.0,
+        "mean": 33.784,
+        "std": 8.334
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 11.0,
+        "p50": 92.0,
+        "p99": 239.0,
+        "mean": 102.372,
+        "std": 48.348
+       }
+      },
+      "seam": 1.102
+     }
+    },
+    "nrao": {
+     "file": "basalt_shingle_nrao.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4291298,
+     "sha256": "c236da34e887c5b961dd22d63255fea67be88ad7a30fefb2c7589d14eb193a1d",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 27.1,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 128.634,
+        "std": 50.994
+       },
+       "normal.y": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 130.231,
+        "std": 51.947
+       },
+       "roughness": {
+        "min": 115,
+        "max": 235,
+        "p1": 139.0,
+        "p50": 187.0,
+        "p99": 235.0,
+        "mean": 182.944,
+        "std": 36.642
+       },
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 36.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 185.182,
+        "std": 63.679
+       }
+      },
+      "seam": 0.816,
+      "normalXYVariance": 0.32417,
+      "normalMaxLengthXY": 0.9632
+     }
+    },
+    "nor": {
+     "file": "basalt_shingle_nor.webp",
+     "role": "nor",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 1292196,
+     "sha256": "f7b952c5a215d441cecde22866462781b538893dd1457cee93e65a9bd1060678",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "normal.z"
+     ],
+     "normalSignalToRoundingDb": 26.9,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 128.374,
+        "std": 49.954
+       },
+       "normal.y": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 129.859,
+        "std": 50.595
+       },
+       "normal.z": {
+        "min": 156,
+        "max": 255,
+        "p1": 181.0,
+        "p50": 239.0,
+        "p99": 255.0,
+        "mean": 231.672,
+        "std": 19.883
+       }
+      },
+      "seam": 0.783,
+      "normalXYVariance": 0.31073,
+      "normalMaxLengthXY": 0.9746,
+      "normalLengthError": 0.0311
+     }
+    },
+    "orm": {
+     "file": "basalt_shingle_orm.webp",
+     "role": "orm",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 441698,
+     "sha256": "4895d04aedc192cad415f2e55d592b0f1d73c2ff6969b6d6cbda97954a4b339d",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "ao",
+      "roughness",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 36.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 185.19,
+        "std": 63.725
+       },
+       "roughness": {
+        "min": 115,
+        "max": 235,
+        "p1": 139.0,
+        "p50": 187.0,
+        "p99": 235.0,
+        "mean": 182.949,
+        "std": 36.672
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 11.0,
+        "p50": 100.0,
+        "p99": 244.0,
+        "mean": 102.403,
+        "std": 48.437
+       }
+      },
+      "seam": 0.699
+     }
+    }
+   }
+  },
+  "basalt_cliff": {
+   "kind": "terrain",
+   "layer": 2,
+   "prop": "basalt",
+   "tileMetres": 5.0,
+   "roughnessBand": [
+    0.78,
+    0.92
+   ],
+   "sources": [
+    "rock_face_03"
+   ],
+   "sourceFiles": [
+    "rock_face_03/AO.jpg",
+    "rock_face_03/Diffuse.jpg",
+    "rock_face_03/Displacement.jpg",
+    "rock_face_03/Rough.jpg",
+    "rock_face_03/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "basalt_cliff_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1361030,
+     "sha256": "09ecf28d63fba0ba2ed3bc87b5b9b0d58cf5512c238c53dbec4aadec0643a963",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 3,
+        "max": 61,
+        "p1": 16.0,
+        "p50": 31.0,
+        "p99": 49.0,
+        "mean": 31.283,
+        "std": 7.16
+       },
+       "albedo.g": {
+        "min": 9,
+        "max": 66,
+        "p1": 20.0,
+        "p50": 36.0,
+        "p99": 54.0,
+        "mean": 36.22,
+        "std": 7.569
+       },
+       "albedo.b": {
+        "min": 15,
+        "max": 74,
+        "p1": 26.0,
+        "p50": 43.0,
+        "p99": 63.0,
+        "mean": 43.377,
+        "std": 7.908
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 16.0,
+        "p50": 146.0,
+        "p99": 250.0,
+        "mean": 146.846,
+        "std": 48.183
+       }
+      },
+      "seam": 0.861
+     }
+    },
+    "nrao": {
+     "file": "basalt_cliff_nrao.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4176046,
+     "sha256": "c658ab70b4180ad80f45825afb9233c208b8a08aea5c9993b755985238f2062c",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 22.8,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 8,
+        "max": 248,
+        "p1": 48.0,
+        "p50": 128.0,
+        "p99": 208.0,
+        "mean": 127.59,
+        "std": 31.486
+       },
+       "normal.y": {
+        "min": 8,
+        "max": 248,
+        "p1": 48.0,
+        "p50": 128.0,
+        "p99": 208.0,
+        "mean": 127.925,
+        "std": 32.078
+       },
+       "roughness": {
+        "min": 199,
+        "max": 235,
+        "p1": 206.0,
+        "p50": 220.0,
+        "p99": 235.0,
+        "mean": 217.911,
+        "std": 6.619
+       },
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 73.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 212.658,
+        "std": 43.688
+       }
+      },
+      "seam": 0.907,
+      "normalXYVariance": 0.12218,
+      "normalMaxLengthXY": 0.9629
+     }
+    },
+    "nor": {
+     "file": "basalt_cliff_nor.webp",
+     "role": "nor",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 1192480,
+     "sha256": "924b8b74c51f64ff3fe9bfb1406d76ff21477f911b6a794576761925e51f8803",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "normal.z"
+     ],
+     "normalSignalToRoundingDb": 22.4,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 16,
+        "max": 248,
+        "p1": 56.0,
+        "p50": 128.0,
+        "p99": 208.0,
+        "mean": 127.519,
+        "std": 30.465
+       },
+       "normal.y": {
+        "min": 8,
+        "max": 248,
+        "p1": 56.0,
+        "p50": 128.0,
+        "p99": 208.0,
+        "mean": 127.84,
+        "std": 30.718
+       },
+       "normal.z": {
+        "min": 165,
+        "max": 255,
+        "p1": 206.0,
+        "p50": 247.0,
+        "p99": 255.0,
+        "mean": 247.373,
+        "std": 10.661
+       }
+      },
+      "seam": 0.843,
+      "normalXYVariance": 0.11521,
+      "normalMaxLengthXY": 0.9629,
+      "normalLengthError": 0.0301
+     }
+    },
+    "orm": {
+     "file": "basalt_cliff_orm.webp",
+     "role": "orm",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 394664,
+     "sha256": "1d9520a5f7ec9ce5cece5b328ef8a87aa64ef91f4860c8d86fea081e4cf93c7b",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "ao",
+      "roughness",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 73.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 212.667,
+        "std": 43.733
+       },
+       "roughness": {
+        "min": 199,
+        "max": 235,
+        "p1": 206.0,
+        "p50": 220.0,
+        "p99": 235.0,
+        "mean": 217.91,
+        "std": 6.623
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 22.0,
+        "p50": 144.0,
+        "p99": 244.0,
+        "mean": 146.858,
+        "std": 48.26
+       }
+      },
+      "seam": 0.748
+     }
+    }
+   }
+  },
+  "basalt_scree": {
+   "kind": "terrain",
+   "layer": 3,
+   "prop": null,
+   "tileMetres": 3.6,
+   "roughnessBand": [
+    0.72,
+    0.94
+   ],
+   "sources": [
+    "gray_rocks",
+    "rocks_ground_01"
+   ],
+   "sourceFiles": [
+    "gray_rocks/AO.jpg",
+    "gray_rocks/Diffuse.jpg",
+    "gray_rocks/Displacement.jpg",
+    "gray_rocks/Rough.jpg",
+    "gray_rocks/nor_gl.jpg",
+    "rocks_ground_01/AO.jpg",
+    "rocks_ground_01/Diffuse.jpg",
+    "rocks_ground_01/Displacement.jpg",
+    "rocks_ground_01/Rough.jpg",
+    "rocks_ground_01/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "basalt_scree_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 2303584,
+     "sha256": "4431fbde966f3770ca7edb525c409b55786bcdd5a38d1b6f493d02415179569a",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 3,
+        "max": 71,
+        "p1": 15.0,
+        "p50": 37.0,
+        "p99": 58.0,
+        "mean": 37.595,
+        "std": 9.319
+       },
+       "albedo.g": {
+        "min": 2,
+        "max": 69,
+        "p1": 16.0,
+        "p50": 37.0,
+        "p99": 57.0,
+        "mean": 37.304,
+        "std": 9.146
+       },
+       "albedo.b": {
+        "min": 0,
+        "max": 70,
+        "p1": 15.0,
+        "p50": 36.0,
+        "p99": 57.0,
+        "mean": 36.617,
+        "std": 9.103
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 22.0,
+        "p50": 141.0,
+        "p99": 255.0,
+        "mean": 142.805,
+        "std": 54.122
+       }
+      },
+      "seam": 0.899
+     }
+    },
+    "nrao": {
+     "file": "basalt_scree_nrao.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4809714,
+     "sha256": "fc5c6aa604f87f9336602f57714b3add05e9b65f1c970a8bea42d0f5dab9d89d",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 26.9,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 128.719,
+        "std": 51.12
+       },
+       "normal.y": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 127.676,
+        "std": 51.03
+       },
+       "roughness": {
+        "min": 184,
+        "max": 240,
+        "p1": 184.0,
+        "p50": 217.0,
+        "p99": 240.0,
+        "mean": 219.02,
+        "std": 10.201
+       },
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 73.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 198.831,
+        "std": 49.974
+       }
+      },
+      "seam": 0.932,
+      "normalXYVariance": 0.31812,
+      "normalMaxLengthXY": 0.9632
+     }
+    }
+   }
+  },
+  "arctic_snow": {
+   "kind": "terrain",
+   "layer": 4,
+   "prop": null,
+   "tileMetres": 4.0,
+   "roughnessBand": [
+    0.42,
+    0.68
+   ],
+   "sources": [
+    "snow_02",
+    "snow_field_aerial"
+   ],
+   "sourceFiles": [
+    "snow_02/AO.jpg",
+    "snow_02/Diffuse.jpg",
+    "snow_02/Displacement.jpg",
+    "snow_02/Rough.jpg",
+    "snow_02/nor_gl.jpg",
+    "snow_field_aerial/AO.jpg",
+    "snow_field_aerial/Diffuse.jpg",
+    "snow_field_aerial/Displacement.jpg",
+    "snow_field_aerial/Rough.jpg",
+    "snow_field_aerial/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "arctic_snow_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1931814,
+     "sha256": "d9ec5504adef233fcedae3da701aa05e218f70dd37f8b346a695423c3fae055c",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 177,
+        "max": 249,
+        "p1": 189.0,
+        "p50": 218.0,
+        "p99": 241.0,
+        "mean": 217.626,
+        "std": 11.693
+       },
+       "albedo.g": {
+        "min": 186,
+        "max": 254,
+        "p1": 198.0,
+        "p50": 226.0,
+        "p99": 247.0,
+        "mean": 224.875,
+        "std": 11.098
+       },
+       "albedo.b": {
+        "min": 196,
+        "max": 255,
+        "p1": 208.0,
+        "p50": 233.0,
+        "p99": 253.0,
+        "mean": 232.643,
+        "std": 9.981
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 16.0,
+        "p50": 141.0,
+        "p99": 244.0,
+        "mean": 142.253,
+        "std": 49.184
+       }
+      },
+      "seam": 1.038
+     }
+    },
+    "nrao": {
+     "file": "arctic_snow_nrao.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4314642,
+     "sha256": "a3acdbb195ba7931cfa7719281d3148463c1033fab2d9edb8bde1f8d4d85c097",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 20.0,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 16,
+        "max": 232,
+        "p1": 72.0,
+        "p50": 128.0,
+        "p99": 184.0,
+        "mean": 127.976,
+        "std": 25.165
+       },
+       "normal.y": {
+        "min": 16,
+        "max": 232,
+        "p1": 72.0,
+        "p50": 128.0,
+        "p99": 176.0,
+        "mean": 128.07,
+        "std": 21.338
+       },
+       "roughness": {
+        "min": 107,
+        "max": 173,
+        "p1": 107.0,
+        "p50": 120.0,
+        "p99": 160.0,
+        "mean": 126.496,
+        "std": 11.311
+       },
+       "ao": {
+        "min": 182,
+        "max": 255,
+        "p1": 182.0,
+        "p50": 255.0,
+        "p99": 255.0,
+        "mean": 235.825,
+        "std": 25.28
+       }
+      },
+      "seam": 0.941,
+      "normalXYVariance": 0.06736,
+      "normalMaxLengthXY": 0.906
+     }
+    }
+   }
+  },
+  "tundra_moss": {
+   "kind": "terrain",
+   "layer": 5,
+   "prop": "moss",
+   "tileMetres": 1.4,
+   "roughnessBand": [
+    0.9,
+    0.96
+   ],
+   "sources": [
+    "forrest_ground_01",
+    "lichen_rock",
+    "moss_01"
+   ],
+   "sourceFiles": [
+    "forrest_ground_01/AO.jpg",
+    "forrest_ground_01/Diffuse.jpg",
+    "forrest_ground_01/Displacement.jpg",
+    "forrest_ground_01/Rough.jpg",
+    "forrest_ground_01/nor_gl.jpg",
+    "lichen_rock/AO.jpg",
+    "lichen_rock/Diffuse.jpg",
+    "lichen_rock/Displacement.jpg",
+    "lichen_rock/Rough.jpg",
+    "lichen_rock/nor_gl.jpg",
+    "moss_01/Alpha.png",
+    "moss_01/Diffuse.jpg",
+    "moss_01/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "tundra_moss_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 2357322,
+     "sha256": "f564a157dbffbcf1581e602f55db6e2c90559345b890cab4705d8e5987ef0400",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 7,
+        "max": 96,
+        "p1": 27.0,
+        "p50": 50.0,
+        "p99": 68.0,
+        "mean": 49.373,
+        "std": 8.806
+       },
+       "albedo.g": {
+        "min": 14,
+        "max": 97,
+        "p1": 34.0,
+        "p50": 57.0,
+        "p99": 73.0,
+        "mean": 56.012,
+        "std": 8.459
+       },
+       "albedo.b": {
+        "min": 0,
+        "max": 77,
+        "p1": 19.0,
+        "p50": 37.0,
+        "p99": 50.0,
+        "mean": 36.112,
+        "std": 6.657
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 16.0,
+        "p50": 130.0,
+        "p99": 244.0,
+        "mean": 132.307,
+        "std": 52.539
+       }
+      },
+      "seam": 0.953
+     }
+    },
+    "nrao": {
+     "file": "tundra_moss_nrao.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4342368,
+     "sha256": "350d27dff6119dc37930d4ffe4f8b3fdf84705a6e9a89331c793d74f54b9a432",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 21.8,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 24,
+        "max": 232,
+        "p1": 64.0,
+        "p50": 128.0,
+        "p99": 192.0,
+        "mean": 127.989,
+        "std": 28.322
+       },
+       "normal.y": {
+        "min": 24,
+        "max": 232,
+        "p1": 64.0,
+        "p50": 128.0,
+        "p99": 192.0,
+        "mean": 128.005,
+        "std": 28.695
+       },
+       "roughness": {
+        "min": 230,
+        "max": 245,
+        "p1": 230.0,
+        "p50": 236.0,
+        "p99": 242.0,
+        "mean": 235.816,
+        "std": 2.94
+       },
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 73.0,
+        "p50": 182.0,
+        "p99": 255.0,
+        "mean": 164.545,
+        "std": 43.402
+       }
+      },
+      "seam": 0.893,
+      "normalXYVariance": 0.09901,
+      "normalMaxLengthXY": 0.8589
+     }
+    },
+    "nor": {
+     "file": "tundra_moss_nor.webp",
+     "role": "nor",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 1090714,
+     "sha256": "9e94b04ec1f2255a598185fc3267568271879838c23796c0705846bfb919fa5b",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "normal.z"
+     ],
+     "normalSignalToRoundingDb": 21.3,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 32,
+        "max": 224,
+        "p1": 72.0,
+        "p50": 128.0,
+        "p99": 184.0,
+        "mean": 127.989,
+        "std": 26.624
+       },
+       "normal.y": {
+        "min": 32,
+        "max": 224,
+        "p1": 72.0,
+        "p50": 128.0,
+        "p99": 184.0,
+        "mean": 128.006,
+        "std": 27.041
+       },
+       "normal.z": {
+        "min": 206,
+        "max": 255,
+        "p1": 230.0,
+        "p50": 247.0,
+        "p99": 255.0,
+        "mean": 249.43,
+        "std": 6.01
+       }
+      },
+      "seam": 0.943,
+      "normalXYVariance": 0.08828,
+      "normalMaxLengthXY": 0.779,
+      "normalLengthError": 0.0301
+     }
+    },
+    "orm": {
+     "file": "tundra_moss_orm.webp",
+     "role": "orm",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 607864,
+     "sha256": "9be86cf51257531ee9c27dc72b38ab5bb3d885f192955c15cc160488660fc5bf",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "ao",
+      "roughness",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 73.0,
+        "p50": 182.0,
+        "p99": 255.0,
+        "mean": 164.53,
+        "std": 43.446
+       },
+       "roughness": {
+        "min": 230,
+        "max": 245,
+        "p1": 230.0,
+        "p50": 236.0,
+        "p99": 242.0,
+        "mean": 235.816,
+        "std": 2.945
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 22.0,
+        "p50": 133.0,
+        "p99": 244.0,
+        "mean": 132.31,
+        "std": 52.597
+       }
+      },
+      "seam": 0.879
+     }
+    }
+   }
+  },
+  "micro_relief": {
+   "kind": "micro",
+   "layer": null,
+   "prop": null,
+   "tileMetres": 2.0,
+   "roughnessBand": [
+    0.1,
+    0.9
+   ],
+   "sources": [
+    "gravel_stones",
+    "sand_02"
+   ],
+   "sourceFiles": [
+    "gravel_stones/AO.jpg",
+    "gravel_stones/Diffuse.jpg",
+    "gravel_stones/Displacement.jpg",
+    "gravel_stones/Rough.jpg",
+    "gravel_stones/nor_gl.jpg",
+    "sand_02/AO.jpg",
+    "sand_02/Diffuse.jpg",
+    "sand_02/Displacement.jpg",
+    "sand_02/Rough.jpg",
+    "sand_02/nor_gl.jpg"
+   ],
+   "files": {
+    "nrao": {
+     "file": "micro_relief.webp",
+     "role": "nrao",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5154512,
+     "sha256": "d5badcaa3c536e32cea49245c2f04ab96827a52b582993ac7c0b7255fd258211",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "roughness",
+      "ao"
+     ],
+     "normalSignalToRoundingDb": 22.0,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 32,
+        "max": 232,
+        "p1": 64.0,
+        "p50": 128.0,
+        "p99": 192.0,
+        "mean": 128.066,
+        "std": 28.731
+       },
+       "normal.y": {
+        "min": 32,
+        "max": 224,
+        "p1": 64.0,
+        "p50": 128.0,
+        "p99": 192.0,
+        "mean": 128.072,
+        "std": 29.398
+       },
+       "roughness": {
+        "min": 26,
+        "max": 230,
+        "p1": 66.0,
+        "p50": 148.0,
+        "p99": 189.0,
+        "mean": 130.802,
+        "std": 29.285
+       },
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 36.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 202.079,
+        "std": 57.372
+       }
+      },
+      "seam": 0.949,
+      "normalXYVariance": 0.10242,
+      "normalMaxLengthXY": 0.8386
+     }
+    }
+   }
+  },
+  "driftwood": {
+   "kind": "prop",
+   "layer": null,
+   "prop": "driftwood",
+   "tileMetres": 1.0,
+   "roughnessBand": [
+    0.84,
+    0.94
+   ],
+   "sources": [
+    "dead_tree_trunk_02"
+   ],
+   "sourceFiles": [
+    "dead_tree_trunk_02/Diffuse.jpg",
+    "dead_tree_trunk_02/arm.jpg",
+    "dead_tree_trunk_02/nor_gl.jpg"
+   ],
+   "files": {
+    "ah": {
+     "file": "driftwood_ah.webp",
+     "role": "ah",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1924350,
+     "sha256": "65b0c76a89534d6cff06b2a15a27ffce0d1d7e6bff5f3a7de288b8e4aee12540",
+     "encoding": "webp-sharp-yuv-q92",
+     "colorSpace": "srgb",
+     "channels": [
+      "albedo.r",
+      "albedo.g",
+      "albedo.b",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "albedo.r": {
+        "min": 17,
+        "max": 129,
+        "p1": 44.0,
+        "p50": 92.0,
+        "p99": 117.0,
+        "mean": 90.943,
+        "std": 12.94
+       },
+       "albedo.g": {
+        "min": 21,
+        "max": 135,
+        "p1": 50.0,
+        "p50": 98.0,
+        "p99": 123.0,
+        "mean": 96.916,
+        "std": 12.959
+       },
+       "albedo.b": {
+        "min": 27,
+        "max": 143,
+        "p1": 56.0,
+        "p50": 105.0,
+        "p99": 131.0,
+        "mean": 104.523,
+        "std": 13.256
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 49.0,
+        "p50": 184.0,
+        "p99": 244.0,
+        "mean": 179.869,
+        "std": 30.174
+       }
+      },
+      "seam": 1.005
+     }
+    },
+    "nor": {
+     "file": "driftwood_nor.webp",
+     "role": "nor",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3979454,
+     "sha256": "6a0b28f4520e1721aed028157f972df8e6a8db76addab19513fe385589830187",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "normal.x",
+      "normal.y",
+      "normal.z"
+     ],
+     "normalSignalToRoundingDb": 22.8,
+     "stats": {
+      "channels": {
+       "normal.x": {
+        "min": 8,
+        "max": 248,
+        "p1": 24.0,
+        "p50": 128.0,
+        "p99": 232.0,
+        "mean": 127.812,
+        "std": 39.407
+       },
+       "normal.y": {
+        "min": 8,
+        "max": 248,
+        "p1": 64.0,
+        "p50": 128.0,
+        "p99": 192.0,
+        "mean": 128.089,
+        "std": 22.555
+       },
+       "normal.z": {
+        "min": 165,
+        "max": 255,
+        "p1": 189.0,
+        "p50": 247.0,
+        "p99": 255.0,
+        "mean": 246.321,
+        "std": 13.145
+       }
+      },
+      "seam": 0.915,
+      "normalXYVariance": 0.12556,
+      "normalMaxLengthXY": 0.9632,
+      "normalLengthError": 0.0301
+     }
+    },
+    "orm": {
+     "file": "driftwood_orm.webp",
+     "role": "orm",
+     "width": 1024,
+     "height": 1024,
+     "bytes": 419352,
+     "sha256": "06e85fbaf3f82863bac4720ec3b025c148ad5d38a9cb1c0e1c38438c76d1ec9b",
+     "encoding": "webp-lossless",
+     "colorSpace": "linear",
+     "channels": [
+      "ao",
+      "roughness",
+      "height"
+     ],
+     "stats": {
+      "channels": {
+       "ao": {
+        "min": 36,
+        "max": 255,
+        "p1": 73.0,
+        "p50": 219.0,
+        "p99": 255.0,
+        "mean": 201.072,
+        "std": 40.504
+       },
+       "roughness": {
+        "min": 214,
+        "max": 240,
+        "p1": 219.0,
+        "p50": 224.0,
+        "p99": 235.0,
+        "mean": 225.114,
+        "std": 4.44
+       },
+       "height": {
+        "min": 0,
+        "max": 255,
+        "p1": 44.0,
+        "p50": 177.0,
+        "p99": 244.0,
+        "mean": 179.763,
+        "std": 30.455
+       }
+      },
+      "seam": 0.844
+     }
+    }
+   }
+  }
+ }
+}

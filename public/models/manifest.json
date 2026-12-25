@@ -1,0 +1,832 @@
+{
+ "version": 1,
+ "units": "metres",
+ "up": "+Y",
+ "front": "+Z",
+ "totalBytes": 29425448,
+ "assets": [
+  {
+   "name": "basalt_arch_hero_lod0",
+   "path": "basalt_arch_hero_lod0.glb",
+   "group": "basalt_arch_hero",
+   "lod": 0,
+   "triangles": 24992,
+   "vertices": 57002,
+   "bounds": {
+    "min": [
+     -22.5012,
+     -1.8322,
+     -4.5764
+    ],
+    "max": [
+     10.5478,
+     11.3369,
+     4.8266
+    ]
+   },
+   "bytes": 3343776,
+   "sha256": "9a331e612d400c459e8ba5377b779d3a823712f363dbabf5d5e61d46847e0f94",
+   "textures": "none",
+   "kind": "basalt",
+   "source": "sculpted: field in tools/build_meshes.py, finished in Blender 5.3.1",
+   "license": "project original",
+   "uvMetres": 2.0,
+   "occlusion": "COLOR_0",
+   "curvature": "_CURVATURE",
+   "place": "fixed",
+   "anchor": "SW_ARCH_ANCHOR in AssetKit.ts: x = 0 is the middle of the passage, y = 0 the highest sand in it, +X runs along the span to the tarn end, +Z is the way through, away from the tarn; the rock goes 1.8 m below y = 0",
+   "passage": {
+    "halfWidth": 2.5,
+    "height": 5.45
+   }
+  },
+  {
+   "name": "basalt_arch_hero_lod1",
+   "path": "basalt_arch_hero_lod1.glb",
+   "group": "basalt_arch_hero",
+   "lod": 1,
+   "triangles": 5990,
+   "vertices": 14634,
+   "bounds": {
+    "min": [
+     -22.5919,
+     -1.896,
+     -4.5586
+    ],
+    "max": [
+     10.5158,
+     11.3074,
+     4.8076
+    ]
+   },
+   "bytes": 857144,
+   "sha256": "934ef9c8361a4c98e517314c31be814ebe621105136ca8071e8b38086bb01d14",
+   "textures": "none",
+   "kind": "basalt",
+   "source": "sculpted: field in tools/build_meshes.py, finished in Blender 5.3.1",
+   "license": "project original",
+   "uvMetres": 2.0,
+   "occlusion": "COLOR_0",
+   "curvature": "_CURVATURE",
+   "place": "fixed",
+   "anchor": "SW_ARCH_ANCHOR in AssetKit.ts: x = 0 is the middle of the passage, y = 0 the highest sand in it, +X runs along the span to the tarn end, +Z is the way through, away from the tarn; the rock goes 1.8 m below y = 0",
+   "passage": {
+    "halfWidth": 2.5,
+    "height": 5.45
+   }
+  },
+  {
+   "name": "basalt_columns_a_lod0",
+   "path": "basalt_columns_a_lod0.glb",
+   "group": "basalt_columns_a",
+   "lod": 0,
+   "triangles": 10996,
+   "vertices": 17751,
+   "bounds": {
+    "min": [
+     -4.3299,
+     -0.9034,
+     -2.6826
+    ],
+    "max": [
+     4.6586,
+     7.1472,
+     2.3747
+    ]
+   },
+   "bytes": 1061736,
+   "sha256": "610d6fa6ebcf092314117b00788a662a0c51ee10c9b7e7aa592b7b1475b32c85",
+   "textures": "none",
+   "kind": "basalt",
+   "source": "sculpted: field in tools/build_meshes.py, finished in Blender 5.3.1",
+   "license": "project original",
+   "uvMetres": 2.0,
+   "occlusion": "COLOR_0",
+   "curvature": "_CURVATURE",
+   "place": "press",
+   "anchor": "middle of the foot at ground level y = 0; the columns go 0.9 m below it; the tall back is -Z",
+   "press": {
+    "radius": 4.659,
+    "halfWidth": 4.659,
+    "height": 7.147
+   }
+  },
+  {
+   "name": "basalt_columns_a_lod1",
+   "path": "basalt_columns_a_lod1.glb",
+   "group": "basalt_columns_a",
+   "lod": 1,
+   "triangles": 2496,
+   "vertices": 4625,
+   "bounds": {
+    "min": [
+     -4.3251,
+     -0.9041,
+     -2.684
+    ],
+    "max": [
+     4.6611,
+     7.1296,
+     2.3609
+    ]
+   },
+   "bytes": 275664,
+   "sha256": "e6debeb3f3a9f628b2c51a5d0e4b3daf0c781add736ffbc493f2251ab515b6c1",
+   "textures": "none",
+   "kind": "basalt",
+   "source": "sculpted: field in tools/build_meshes.py, finished in Blender 5.3.1",
+   "license": "project original",
+   "uvMetres": 2.0,
+   "occlusion": "COLOR_0",
+   "curvature": "_CURVATURE",
+   "place": "press",
+   "anchor": "middle of the foot at ground level y = 0; the columns go 0.9 m below it; the tall back is -Z",
+   "press": {
+    "radius": 4.659,
+    "halfWidth": 4.659,
+    "height": 7.147
+   }
+  },
+  {
+   "name": "basalt_columns_b_lod0",
+   "path": "basalt_columns_b_lod0.glb",
+   "group": "basalt_columns_b",
+   "lod": 0,
+   "triangles": 8999,
+   "vertices": 16526,
+   "bounds": {
+    "min": [
+     -5.0343,
+     -0.7033,
+     -2.7523
+    ],
+    "max": [
+     4.6409,
+     1.7216,
+     2.6775
+    ]
+   },
+   "bytes": 981156,
+   "sha256": "98317944407265cd39b23ff10dab6421d9cc54d4065eb3c6a341c81087d6f483",
+   "textures": "none",
+   "kind": "basalt",
+   "source": "sculpted: field in tools/build_meshes.py, finished in Blender 5.3.1",
+   "license": "project original",
+   "uvMetres": 2.0,
+   "occlusion": "COLOR_0",
+   "curvature": "_CURVATURE",
+   "place": "rest",
+   "anchor": "middle of the foot at ground level y = 0; the ledge goes 0.7 m below it; the high side is -Z",
+   "rest": {
+    "radiusX": 5.034,
+    "radiusZ": 2.752,
+    "sink": 0.05
+   }
+  },
+  {
+   "name": "basalt_columns_b_lod1",
+   "path": "basalt_columns_b_lod1.glb",
+   "group": "basalt_columns_b",
+   "lod": 1,
+   "triangles": 1999,
+   "vertices": 3956,
+   "bounds": {
+    "min": [
+     -5.0216,
+     -0.7082,
+     -2.7565
+    ],
+    "max": [
+     4.6296,
+     1.7046,
+     2.6615
+    ]
+   },
+   "bytes": 235220,
+   "sha256": "b47cef2676d17d6723f05c3da40995880d3955c99128e65ffe0c10769b3fa1aa",
+   "textures": "none",
+   "kind": "basalt",
+   "source": "sculpted: field in tools/build_meshes.py, finished in Blender 5.3.1",
+   "license": "project original",
+   "uvMetres": 2.0,
+   "occlusion": "COLOR_0",
+   "curvature": "_CURVATURE",
+   "place": "rest",
+   "anchor": "middle of the foot at ground level y = 0; the ledge goes 0.7 m below it; the high side is -Z",
+   "rest": {
+    "radiusX": 5.034,
+    "radiusZ": 2.752,
+    "sink": 0.05
+   }
+  },
+  {
+   "name": "boulder_a_lod0",
+   "path": "boulder_a_lod0.glb",
+   "group": "boulder_a",
+   "lod": 0,
+   "triangles": 3800,
+   "vertices": 3046,
+   "bounds": {
+    "min": [
+     -0.6289,
+     0.0028,
+     -0.9029
+    ],
+    "max": [
+     0.6353,
+     0.9973,
+     0.9108
+    ]
+   },
+   "bytes": 2520940,
+   "sha256": "e33ba921fa670f8b6b724e76013281110fa82f21e52867dd170f563bb3cfee84",
+   "textures": "embedded",
+   "kind": "boulder",
+   "source": "boulder_01/boulder_01",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0",
+   "rest": {
+    "radiusX": 0.636,
+    "radiusZ": 0.915,
+    "sink": 0.158
+   }
+  },
+  {
+   "name": "boulder_a_lod1",
+   "path": "boulder_a_lod1.glb",
+   "group": "boulder_a",
+   "lod": 1,
+   "triangles": 800,
+   "vertices": 960,
+   "bounds": {
+    "min": [
+     -0.6289,
+     0.0173,
+     -0.8953
+    ],
+    "max": [
+     0.6353,
+     0.9912,
+     0.9108
+    ]
+   },
+   "bytes": 52220,
+   "sha256": "0921983d2bff6bd7d83b8a54b8f91de4bfac9c751916b658acb8bb5fd8d7d05f",
+   "textures": "none",
+   "materialFrom": "boulder_a_lod0",
+   "kind": "boulder",
+   "source": "boulder_01/boulder_01",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0",
+   "rest": {
+    "radiusX": 0.636,
+    "radiusZ": 0.915,
+    "sink": 0.158
+   }
+  },
+  {
+   "name": "rock_moss_a_lod0",
+   "path": "rock_moss_a_lod0.glb",
+   "group": "rock_moss_a",
+   "lod": 0,
+   "triangles": 3800,
+   "vertices": 2193,
+   "bounds": {
+    "min": [
+     -1.0638,
+     0.0,
+     -0.9824
+    ],
+    "max": [
+     1.0638,
+     1.7637,
+     0.9824
+    ]
+   },
+   "bytes": 946644,
+   "sha256": "829fb28d4c017713c982d3bd67156af1f4fd019fabbdcd6d3a6541d5242d3928",
+   "textures": "embedded",
+   "kind": "boulder",
+   "source": "rock_moss_set_01/rock_moss_set_01_rock04",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0",
+   "rest": {
+    "radiusX": 1.064,
+    "radiusZ": 0.982,
+    "sink": 0.216
+   }
+  },
+  {
+   "name": "rock_moss_a_lod1",
+   "path": "rock_moss_a_lod1.glb",
+   "group": "rock_moss_a",
+   "lod": 1,
+   "triangles": 800,
+   "vertices": 513,
+   "bounds": {
+    "min": [
+     -1.0465,
+     0.0096,
+     -0.9824
+    ],
+    "max": [
+     1.0635,
+     1.7632,
+     0.9799
+    ]
+   },
+   "bytes": 30764,
+   "sha256": "77c8aa59f57b493da70bad498c9979f47480766c7e75223ae327aa354ef35f15",
+   "textures": "none",
+   "materialFrom": "rock_moss_a_lod0",
+   "kind": "boulder",
+   "source": "rock_moss_set_01/rock_moss_set_01_rock04",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0",
+   "rest": {
+    "radiusX": 1.064,
+    "radiusZ": 0.982,
+    "sink": 0.216
+   }
+  },
+  {
+   "name": "rock_moss_b_lod0",
+   "path": "rock_moss_b_lod0.glb",
+   "group": "rock_moss_b",
+   "lod": 0,
+   "triangles": 3800,
+   "vertices": 2212,
+   "bounds": {
+    "min": [
+     -0.7898,
+     0.0,
+     -0.7217
+    ],
+    "max": [
+     0.788,
+     0.736,
+     0.7217
+    ]
+   },
+   "bytes": 1120084,
+   "sha256": "190cc4e30eba44e6e532348044730ba0a5a9e5dc1842d153d329a59ba5c3b06f",
+   "textures": "embedded",
+   "kind": "boulder",
+   "source": "rock_moss_set_02/rock_moss_set_02_rock12",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0",
+   "rest": {
+    "radiusX": 0.79,
+    "radiusZ": 0.722,
+    "sink": 0.194
+   }
+  },
+  {
+   "name": "rock_moss_b_lod1",
+   "path": "rock_moss_b_lod1.glb",
+   "group": "rock_moss_b",
+   "lod": 1,
+   "triangles": 800,
+   "vertices": 521,
+   "bounds": {
+    "min": [
+     -0.7746,
+     0.0,
+     -0.7166
+    ],
+    "max": [
+     0.7869,
+     0.736,
+     0.7217
+    ]
+   },
+   "bytes": 31132,
+   "sha256": "cb619b147bfc4164b67994571138ce30645afc808ca70aba079993bc61b82b3a",
+   "textures": "none",
+   "materialFrom": "rock_moss_b_lod0",
+   "kind": "boulder",
+   "source": "rock_moss_set_02/rock_moss_set_02_rock12",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0",
+   "rest": {
+    "radiusX": 0.79,
+    "radiusZ": 0.722,
+    "sink": 0.194
+   }
+  },
+  {
+   "name": "cliff_wall_a_lod0",
+   "path": "cliff_wall_a_lod0.glb",
+   "group": "cliff_wall_a",
+   "lod": 0,
+   "triangles": 13000,
+   "vertices": 9372,
+   "bounds": {
+    "min": [
+     -10.0901,
+     0.0026,
+     0.0
+    ],
+    "max": [
+     10.0656,
+     9.6179,
+     2.1567
+    ]
+   },
+   "bytes": 2735476,
+   "sha256": "1758041fb59f501c08230d76977042575c0a9a030dcd376d86d8cdbaff9b3ee3",
+   "textures": "embedded",
+   "kind": "cliff",
+   "source": "namaqualand_cliff_02",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 10.09,
+    "halfWidth": 10.09,
+    "height": 9.618
+   },
+   "leanBack": 0.7229
+  },
+  {
+   "name": "cliff_wall_a_lod1",
+   "path": "cliff_wall_a_lod1.glb",
+   "group": "cliff_wall_a",
+   "lod": 1,
+   "triangles": 3200,
+   "vertices": 3019,
+   "bounds": {
+    "min": [
+     -10.0395,
+     0.0498,
+     0.0
+    ],
+    "max": [
+     10.0534,
+     9.5698,
+     2.1152
+    ]
+   },
+   "bytes": 165468,
+   "sha256": "de9b28a624b20455666ce8dc460d7ae55ab1afc5e8e8e82fa602f8c62931efa2",
+   "textures": "none",
+   "materialFrom": "cliff_wall_a_lod0",
+   "kind": "cliff",
+   "source": "namaqualand_cliff_02",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 10.09,
+    "halfWidth": 10.09,
+    "height": 9.618
+   },
+   "leanBack": 0.7229
+  },
+  {
+   "name": "cliff_wall_b_lod0",
+   "path": "cliff_wall_b_lod0.glb",
+   "group": "cliff_wall_b",
+   "lod": 0,
+   "triangles": 13000,
+   "vertices": 7726,
+   "bounds": {
+    "min": [
+     -5.1714,
+     0.0,
+     0.0
+    ],
+    "max": [
+     5.1572,
+     10.7578,
+     4.105
+    ]
+   },
+   "bytes": 2947688,
+   "sha256": "51691f1620c6e72f72888792f62fb013addca5c7b15e3a9e827ca1fdaf338b5c",
+   "textures": "embedded",
+   "kind": "cliff",
+   "source": "mountainside",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 5.413,
+    "halfWidth": 5.171,
+    "height": 10.825
+   },
+   "leanBack": 0.2428
+  },
+  {
+   "name": "cliff_wall_b_lod1",
+   "path": "cliff_wall_b_lod1.glb",
+   "group": "cliff_wall_b",
+   "lod": 1,
+   "triangles": 3200,
+   "vertices": 2226,
+   "bounds": {
+    "min": [
+     -5.1714,
+     0.0,
+     0.0
+    ],
+    "max": [
+     5.1572,
+     10.7578,
+     4.0486
+    ]
+   },
+   "bytes": 127388,
+   "sha256": "d4b0e693807ff249c5aa62156ea68a5d1498b097e938ce280c02ddf7a205c63b",
+   "textures": "none",
+   "materialFrom": "cliff_wall_b_lod0",
+   "kind": "cliff",
+   "source": "mountainside",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 5.413,
+    "halfWidth": 5.171,
+    "height": 10.825
+   },
+   "leanBack": 0.2428
+  },
+  {
+   "name": "rock_face_a_lod0",
+   "path": "rock_face_a_lod0.glb",
+   "group": "rock_face_a",
+   "lod": 0,
+   "triangles": 8000,
+   "vertices": 4645,
+   "bounds": {
+    "min": [
+     -2.5202,
+     0.0109,
+     0.0
+    ],
+    "max": [
+     2.5202,
+     5.107,
+     1.097
+    ]
+   },
+   "bytes": 2386836,
+   "sha256": "cccf3946d0d83b32808c82a3cbc9e1ca26a10d7cabc99d5479026b34de4c8a04",
+   "textures": "embedded",
+   "kind": "cliff",
+   "source": "rock_face_01",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 2.558,
+    "halfWidth": 2.52,
+    "height": 5.116
+   },
+   "leanBack": 0.7823
+  },
+  {
+   "name": "rock_face_a_lod1",
+   "path": "rock_face_a_lod1.glb",
+   "group": "rock_face_a",
+   "lod": 1,
+   "triangles": 2200,
+   "vertices": 1425,
+   "bounds": {
+    "min": [
+     -2.5202,
+     0.0109,
+     0.0
+    ],
+    "max": [
+     2.4887,
+     5.1164,
+     1.0936
+    ]
+   },
+   "bytes": 82952,
+   "sha256": "38ddfb7fa502673af50be2d67d27dd6f61b7738ce5e406c2b4a6fe7a8775305a",
+   "textures": "none",
+   "materialFrom": "rock_face_a_lod0",
+   "kind": "cliff",
+   "source": "rock_face_01",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 2.558,
+    "halfWidth": 2.52,
+    "height": 5.116
+   },
+   "leanBack": 0.7823
+  },
+  {
+   "name": "rock_face_b_lod0",
+   "path": "rock_face_b_lod0.glb",
+   "group": "rock_face_b",
+   "lod": 0,
+   "triangles": 8000,
+   "vertices": 5076,
+   "bounds": {
+    "min": [
+     -1.4897,
+     0.0,
+     0.0
+    ],
+    "max": [
+     1.4914,
+     3.0743,
+     0.6683
+    ]
+   },
+   "bytes": 2565080,
+   "sha256": "7ea4279fcbeae875256cd2bff90cf393616315f23734e8de5dcd2eb84a287e2b",
+   "textures": "embedded",
+   "kind": "cliff",
+   "source": "rock_face_02",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 1.54,
+    "halfWidth": 1.491,
+    "height": 3.08
+   },
+   "leanBack": 0.5368
+  },
+  {
+   "name": "rock_face_b_lod1",
+   "path": "rock_face_b_lod1.glb",
+   "group": "rock_face_b",
+   "lod": 1,
+   "triangles": 2200,
+   "vertices": 1686,
+   "bounds": {
+    "min": [
+     -1.4897,
+     0.0093,
+     0.0
+    ],
+    "max": [
+     1.4914,
+     3.0743,
+     0.6605
+    ]
+   },
+   "bytes": 95484,
+   "sha256": "190252a8533291e56366c297e8411e74af402ebbcefe1e612cda9be9ecb9ffd5",
+   "textures": "none",
+   "materialFrom": "rock_face_b_lod0",
+   "kind": "cliff",
+   "source": "rock_face_02",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "press",
+   "anchor": "middle of the lower edge of the rim; the whole rim lies on z = 0 and the rock stands in front of it (+Z)",
+   "press": {
+    "radius": 1.54,
+    "halfWidth": 1.491,
+    "height": 3.08
+   },
+   "leanBack": 0.5368
+  },
+  {
+   "name": "driftwood_branch",
+   "path": "driftwood_branch.glb",
+   "group": "driftwood_branch",
+   "lod": 0,
+   "triangles": 2299,
+   "vertices": 2536,
+   "bounds": {
+    "min": [
+     -1.0393,
+     0.0,
+     -0.2585
+    ],
+    "max": [
+     1.035,
+     0.5456,
+     0.2561
+    ]
+   },
+   "bytes": 2581432,
+   "sha256": "a6471bf5dcca57ba2de236528d8ec837caeb3137cb93d39db151b2d9f79cc58b",
+   "textures": "embedded",
+   "kind": "driftwood",
+   "source": "dry_branches_medium_01/dry_branches_medium_01_a",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0; the wood lies along X",
+   "rest": {
+    "radiusX": 1.039,
+    "radiusZ": 0.258,
+    "sink": 0.474
+   }
+  },
+  {
+   "name": "driftwood_trunk",
+   "path": "driftwood_trunk.glb",
+   "group": "driftwood_trunk",
+   "lod": 0,
+   "triangles": 4596,
+   "vertices": 3507,
+   "bounds": {
+    "min": [
+     -2.024,
+     0.0002,
+     -0.5262
+    ],
+    "max": [
+     2.0056,
+     1.0515,
+     0.523
+    ]
+   },
+   "bytes": 2674108,
+   "sha256": "f2fc6a779dde1874e0e04e19352deaf2e11d19d79665bed38985e8db660f7d75",
+   "textures": "embedded",
+   "kind": "driftwood",
+   "source": "dead_tree_trunk_02/dead_tree_trunk_02",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "middle of the footprint, lowest point on y = 0; the wood lies along X",
+   "rest": {
+    "radiusX": 2.026,
+    "radiusZ": 0.528,
+    "sink": 0.599
+   }
+  },
+  {
+   "name": "moss_cushion",
+   "path": "moss_cushion.glb",
+   "group": "moss_cushion",
+   "lod": 0,
+   "triangles": 1886,
+   "vertices": 1738,
+   "bounds": {
+    "min": [
+     -0.4783,
+     -0.05,
+     -0.3825
+    ],
+    "max": [
+     0.5063,
+     0.2198,
+     0.4058
+    ]
+   },
+   "bytes": 1121436,
+   "sha256": "c6bd4a23ed42dc060b1fb6340d3c1f27db1cfa47db8493517304340d5dad8238",
+   "textures": "embedded",
+   "kind": "flora",
+   "source": "moss_01",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "ground level on y = 0; the rim of the cushion goes 5 cm below it",
+   "rest": {
+    "radiusX": 0.42,
+    "radiusZ": 0.38,
+    "sink": 0.05
+   }
+  },
+  {
+   "name": "tundra_grass",
+   "path": "tundra_grass.glb",
+   "group": "tundra_grass",
+   "lod": 0,
+   "triangles": 940,
+   "vertices": 1078,
+   "bounds": {
+    "min": [
+     -0.2391,
+     0.0,
+     -0.2123
+    ],
+    "max": [
+     0.2391,
+     0.7467,
+     0.2123
+    ]
+   },
+   "bytes": 485620,
+   "sha256": "6001bcf9b3f6a6633ee2da76527afc939a1e6aa9056453c191217716eab3214f",
+   "textures": "embedded",
+   "kind": "flora",
+   "source": "grass_medium_01",
+   "license": "CC0 1.0, Poly Haven",
+   "place": "rest",
+   "anchor": "root on y = 0",
+   "rest": {
+    "radiusX": 0.16,
+    "radiusZ": 0.16,
+    "sink": 0.12
+   }
+  }
+ ]
+}

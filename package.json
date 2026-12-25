@@ -1,0 +1,27 @@
+{
+  "name": "northern-lights",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Elsewhere \u2014 Iceland under the Northern Lights: a first-person WebGL2 experience along volcanic black sand, a glacial lagoon, a basalt sea arch, and real 2 m ArcticDEM Icelandic massifs beneath real-time aurora curtains.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://letazancode.com/play/northern-lights/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/letazancode/northern-lights.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}
